@@ -370,12 +370,7 @@ svg { display: block; }
 .btn-main:hover { background: #fff; }
 .btn-main svg { width: 14px; height: 14px; }
 .hero-meta { color: #fff; font: 9.5px/1 var(--mono); }
-.hero-mark {
-  position: absolute; right: 54px; bottom: 20px;
-  width: 180px; height: 180px;
-  opacity: 1;
-  pointer-events: none;
-}
+
 
 .home-welcome {
   flex: 0 0 74px;
@@ -458,8 +453,9 @@ svg { display: block; }
 /* Capa: troca do vermelho pelo preto e do preto pelo vermelho */
 .slide.cover .home-hero {
   background:
-    radial-gradient(520px 280px at 88% 15%, rgba(254, 225, 7, .12), transparent 60%),
-    linear-gradient(105deg, #1b1714 0%, #11100e 62%, #000000 100%);
+    linear-gradient(90deg, rgba(17, 15, 13, .97) 0%, rgba(17, 15, 13, .93) 36%, rgba(17, 15, 13, .64) 66%, rgba(17, 15, 13, .28) 100%),
+    url("../assets/wine-hero.jpg") center 42% / cover no-repeat,
+    #1b1714;
 }
 .slide.cover .home-footer {
   background: var(--brand);
