@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Palato Energy · Execução, evolução e resposta à crise · GP 26.2</title>
+<meta name="description" content="Apresentação final do Palato Energy — governança, comunicação e painel de alertas para mitigação de FDIA em Smart Grids. GP 26.2 · IFAL.">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/favicon.png">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+
+<svg class="sprite" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3.5 21 20H3l9-16.5Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M12 9v4.5M12 17v.2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 7v5.5l3.5 2" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-board" viewBox="0 0 24 24"><rect x="3.5" y="4" width="17" height="16" rx="2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 4v16M15 4v16" fill="none" stroke="currentColor" stroke-width="1.5"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 20 6v6c0 5-3.5 7.7-8 9-4.5-1.3-8-4-8-9V6l8-3Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="m8.5 12 2.3 2.2 4.7-4.7" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-pause" viewBox="0 0 24 24"><rect x="7" y="5" width="3.5" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="3.5" height="14" rx="1" fill="currentColor"/></symbol>
+  <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5 19 12 8 18.5v-13Z" fill="currentColor"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="12" rx="1.8" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M9 20h6M12 16.5V20" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+</svg>
+
+<div id="app">
+  <div id="stage-wrap">
+    <div id="stage">
+
+      <header class="topbar">
+        <div class="brand">
+          <img class="brand-logo" src="assets/logo-mark.png" alt="">
+          <span class="wordmark"><b>PALATO</b><em>ENERGY</em></span>
+          <span class="brand-sep"></span>
+          <span class="brand-sub">Execução, evolução e crise · Etapa 2</span>
+        </div>
+        <div class="topmeta">
+          <span class="tag" id="section-tag">Abertura</span>
+          <span class="presenter-chip">
+            <span class="avatar" id="presenter-avatar">EP</span>
+            <span class="presenter-text"><b id="presenter-name">Eduardo</b><small id="presenter-role">planejamento e crise</small></span>
+          </span>
+        </div>
+      </header>
+
+      <main class="deck" id="deck">
+
+        <!-- 01 · CAPA -->
+        <section class="slide cover" data-title="Capa" data-presenter="Eduardo" data-role="planejamento e crise" data-time="0:20" data-tag="Abertura" data-notes="Boa noite. Somos a equipe do Palato Energy. Em 15 minutos mostramos o problema, a resposta em três artefatos e, principalmente, o que a execução provou. A tese é simples: o alerta passa de turno; o contexto precisa passar junto." data-source="Projeto Palato Energy · GP 26.2">
+          <div class="home">
+            <nav class="home-nav">
+              <div class="brand-lockup">
+                <img class="brand-logo sm" src="assets/logo-mark.png" alt="">
+                <span class="wordmark"><b>PALATO</b><em>ENERGY</em></span>
+              </div>
+              <div class="home-menu">
+                <button type="button" data-goto="2">Problema</button>
+                <span>·</span>
+                <button type="button" data-goto="7">Produto</button>
+                <span>·</span>
+                <button type="button" data-goto="6">Execução</button>
+                <span>·</span>
+                <button type="button" data-goto="11">Resultados</button>
+              </div>
+              <div class="home-search" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="m15.2 15.2 4.3 4.3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+                <span>Buscar alertas</span>
+                <kbd>⌘K</kbd>
+              </div>
+            </nav>
+
+            <section class="home-hero">
+              <div class="hero-copy">
+                <p class="hero-kicker"><span></span> Apresentação final · GP 26.2 · IFAL</p>
+                <h1><span>PALATO</span> <em>ENERGY</em></h1>
+                <p class="hero-sub">Governança, comunicação e painel de alertas para mitigação de <strong>FDIA</strong> em Smart Grids.</p>
+                <div class="hero-actions">
+                  <button type="button" class="btn-main" data-goto="2">Iniciar apresentação <svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <span class="hero-meta">15 min · 13 slides</span>
+                </div>
+              </div>
+              <img class="hero-mark" src="assets/logo-mark-light.png" alt="">
+            </section>
+
+            <section class="home-welcome">
+              <div class="welcome-mark"><img class="welcome-icon" src="assets/logo-mark.png" alt=""><span class="welcome-label">Bem-vindo</span></div>
+              <p class="welcome-text">O alerta passa de turno. <b>O contexto precisa passar junto.</b></p>
+            </section>
+
+            <section class="home-cards">
+              <article class="home-card">
+                <div class="card-top"><span class="card-cat">Produto</span><svg><use href="#i-board"></use></svg></div>
+                <div class="card-visual">
+                  <div class="mini-alert"><span class="st-dot amber"></span><b>AL-014</b><em>Suspeito</em></div>
+                  <div class="mini-alert"><span class="st-dot green"></span><b>AL-011</b><em>Validado</em></div>
+                </div>
+                <h2>Painel de alertas</h2>
+                <p>O que está pendente e quão confiável é cada leitura.</p>
+                <button type="button" data-goto="7">Ver painel <span>→</span></button>
+              </article>
+              <article class="home-card">
+                <div class="card-top"><span class="card-cat">Repasse</span><svg><use href="#i-check"></use></svg></div>
+                <div class="card-visual mini-checklist">
+                  <i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i>
+                </div>
+                <h2>Checklist de passagem</h2>
+                <p>Cinco campos conferidos antes de o turno seguinte assumir.</p>
+                <button type="button" data-goto="8">Ver checklist <span>→</span></button>
+              </article>
+              <article class="home-card">
+                <div class="card-top"><span class="card-cat">Evidência</span><svg><use href="#i-shield"></use></svg></div>
+                <div class="card-visual mini-valid">
+                  <div><b>3/4</b><span>1ª rodada</span></div><em>→</em><div><b>4/4</b><span>2ª rodada</span></div>
+                </div>
+                <h2>Roteiro de validação</h2>
+                <p>O turno B retoma o caso usando apenas painel e checklist.</p>
+                <button type="button" data-goto="9">Ver validação <span>→</span></button>
+              </article>
+            </section>
+
+            <footer class="home-footer">
+              <div class="team-names">
+                <b>Eduardo Calado</b><b>Eliezir Neto</b><b>Henrique Carvalho</b><b>Raphael Silverio</b><b>Bruno Lima</b>
+              </div>
+              <div class="footer-bottom">
+                <span>IFAL · Campus Maceió · Sistemas de Informação · Gestão de Projetos · Prof. Wellington Pereira da Silva · Etapa 2 · 2026</span>
+                <span class="home-lema">Repasse completo, todos os turnos.</span>
+              </div>
+            </footer>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 02 · PROBLEMA + ESCOPO -->
+        <section class="slide problem-slide" data-title="Problema e escopo" data-presenter="Eduardo" data-role="planejamento e crise" data-time="1:20" data-tag="Problema e escopo" data-notes="O problema começa no repasse. O turno A registra o alerta e faz três verificações. Às 14h, o contexto fica com o operador. O turno B recebe o caso, mas não sabe o status, o que já foi checado, qual é a próxima ação nem quem responde. O objetivo do projeto é garantir que essas quatro informações cheguem ao turno seguinte. O escopo termina na confirmação de recebimento; integração real e confirmação técnica da causa ficam fora." data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> O problema e o recorte</p>
+              <h2 class="title">O alerta passa.<br><em>O contexto não.</em></h2>
+            </div>
+            <p class="head-note">Um alerta aberto na troca de turno transfere a decisão sem transferir o histórico.</p>
+          </div>
+
+          <div class="problem-layout">
+            <div class="handover-story">
+              <div class="story-step">
+                <span class="story-num">1</span>
+                <div><b>Turno A registra</b><p>AL-014 · 237,6 V · 3 verificações</p></div>
+                <span class="pill gray">06h–14h</span>
+              </div>
+              <div class="story-link"><span>14h00</span><i></i><em>repasse</em></div>
+              <div class="story-step warn">
+                <span class="story-num">2</span>
+                <div><b>Repasse sem checklist</b><p>o contexto fica com o operador</p></div>
+                <span class="pill amber">informal</span>
+              </div>
+              <div class="story-link"><span>14h02</span><i></i><em>turno B</em></div>
+              <div class="story-step danger">
+                <span class="story-num">3</span>
+                <div><b>Turno B não sabe</b><p>status · verificações · próxima ação · responsável</p></div>
+                <span class="pill red">contexto perdido</span>
+              </div>
+              <div class="question-chips">
+                <span>Status?</span><span>O que já foi checado?</span><span>Próxima ação?</span><span>Quem responde?</span>
+              </div>
+              <div class="consequence-row">
+                <div><b>Retrabalho</b><span>verificações repetidas</span></div>
+                <div><b>Ação pendente</b><span>caso assumido pela metade</span></div>
+                <div><b>Histórico</b><span>rastreabilidade perdida</span></div>
+              </div>
+              <div class="problem-callout"><b>Não falta alerta. Falta repasse.</b><span>O turno B refaz o caminho para descobrir o que já foi feito.</span></div>
+            </div>
+
+            <aside class="scope-summary">
+              <div class="objective-card">
+                <span class="card-label">Objetivo central</span>
+                <h3>Continuidade do acompanhamento.</h3>
+                <p>O turno B retoma o caso <b>sem perguntar ao turno A</b>.</p>
+                <div class="goal-metrics"><div><b>5/5</b><span>campos no repasse</span></div><div><b>4/4</b><span>informações recuperadas</span></div></div>
+              </div>
+              <div class="scope-mini">
+                <div class="scope-col in">
+                  <span>Dentro</span>
+                  <ul><li>Classificação suspeito × validado</li><li>Responsável e próxima ação</li><li>Confirmação de recebimento</li><li>Validação em ambiente simulado</li></ul>
+                </div>
+                <div class="scope-col out">
+                  <span>Fora</span>
+                  <ul class="out-list"><li>Integração com sistemas reais</li><li>Confirmação técnica da causa</li><li>Dados reais de operação</li><li>Eficácia em campo</li></ul>
+                </div>
+              </div>
+            </aside>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 03 · FUNDAMENTAÇÃO -->
+        <section class="slide foundation-slide" data-title="Fundamentação" data-presenter="Eliezir" data-role="protótipo do painel" data-time="1:40" data-tag="Fundamentação" data-notes="Três artigos, três decisões, três lugares na tela. Caleb sustenta a separação entre dado observado e dado validado — está no card amarelo do painel. De Bakker sustenta responsável e próxima ação obrigatórios — está no alerta sem responsável e no repasse bloqueado. Plocher sustenta o checklist estruturado — está nos cinco campos. Os números no print mostram exatamente onde cada decisão aparece." data-source="Caleb et al. (2026); De Bakker et al. (2011); Plocher et al. (2011)">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Fundamentação · matriz de rastreabilidade</p>
+              <h2 class="title">Nenhum artigo<br><em>é decoração.</em></h2>
+            </div>
+            <div class="head-stack"><p class="head-note">Cada contribuição virou uma decisão concreta — e aparece na tela.</p><span class="key-tag"><b>3</b> artigos <em>→</em> <b>3</b> decisões</span></div>
+          </div>
+
+          <div class="trace-layout">
+            <div class="trace-list">
+              <article class="trace-item">
+                <span class="trace-num">1</span>
+                <div class="trace-cite"><span class="axis fdia">FDIA</span><b>Caleb, Shao &amp; Kaabouch (2026)</b><small>False Data Injection Attacks on Smart Grids</small></div>
+                <div class="trace-decision"><b>Dado observado ≠ dado validado</b><span>Classificação obrigatória em todo alerta.</span></div>
+              </article>
+              <article class="trace-item">
+                <span class="trace-num">2</span>
+                <div class="trace-cite"><span class="axis mgmt">Gestão</span><b>De Bakker, Boonstra &amp; Wortmann (2011)</b><small>Risk Management Affecting IS/IT Project Success</small></div>
+                <div class="trace-decision"><b>Responsável + próxima ação</b><span>Sem os dois, o repasse fica bloqueado.</span></div>
+              </article>
+              <article class="trace-item">
+                <span class="trace-num">3</span>
+                <div class="trace-cite"><span class="axis comp">Handover</span><b>Plocher et al. (2011)</b><small>Effective Shift Handover</small></div>
+                <div class="trace-decision"><b>Checklist de 5 campos</b><span>Registro estruturado para quem assume o turno.</span></div>
+              </article>
+            </div>
+
+            <div class="evidence-stack">
+              <figure class="shot main-shot">
+                <img src="assets/callouts/painel-alerta.png" alt="Tela de detalhe do alerta AL-014, com dado observado suspeito, dado confirmado e próxima ação bloqueada.">
+                <span class="pin" style="left:5%;top:32%">1</span>
+                <span class="pin" style="left:5%;top:49%">2</span>
+                <figcaption>Painel · AL-014</figcaption>
+              </figure>
+              <figure class="shot strip-shot">
+                <img src="assets/callouts/checklist-strip.png" alt="Trecho do checklist de passagem de turno com os cinco campos.">
+                <span class="pin" style="left:5%;top:44%">3</span>
+                <figcaption>Checklist · 5 campos</figcaption>
+              </figure>
+            </div>
+          </div>
+          <p class="source">Caleb, Shao &amp; Kaabouch (2026); De Bakker, Boonstra &amp; Wortmann (2011); Plocher et al. (2011).</p>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 04 · PLANEJAMENTO -->
+        <section class="slide planning-slide" data-title="Planejamento" data-presenter="Eduardo" data-role="planejamento e crise" data-time="0:50" data-tag="Planejamento" data-notes="A EAP tem quatro frentes, cada uma com entregável e responsável. O cronograma de 14 dias tem quatro marcos: Etapa 1 em 13/11, checkpoint e crise em 20/11, validação em 25/11 e entrega em 27/11. Nenhum marco atrasou." data-optional="true" data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Planejamento</p>
+              <h2 class="title">Quatro frentes.<br><em>Quatro marcos.</em></h2>
+            </div>
+            <div class="kpi-inline"><div><b>4</b><span>pacotes na EAP</span></div><div><b>14</b><span>dias de execução</span></div></div>
+          </div>
+
+          <div class="planning-layout">
+            <div class="eap-list">
+              <div class="eap-row"><span class="eap-num">1</span><div><b>Planejamento e gestão</b><p>Termo de abertura · artigos · riscos · RACI</p></div><span class="eap-owner">Eduardo</span><span class="pill gray">documentação inicial</span></div>
+              <div class="eap-row"><span class="eap-num">2</span><div><b>Protótipo do painel</b><p>Alertas · estados · responsável · próxima ação</p></div><span class="eap-owner">Eliezir</span><span class="pill blue">painel navegável</span></div>
+              <div class="eap-row"><span class="eap-num">3</span><div><b>Checklist de repasse</b><p>5 campos · bloqueio · confirmação de recebimento</p></div><span class="eap-owner">Henrique + Bruno</span><span class="pill amber">checklist</span></div>
+              <div class="eap-row"><span class="eap-num">4</span><div><b>Validação</b><p>Cenário AL-001 · exercício A→B · registro</p></div><span class="eap-owner">Raphael</span><span class="pill green">evidência</span></div>
+            </div>
+            <div class="milestones">
+              <div class="ms-item done"><span class="ms-dot"></span><div><b>13/11</b><p>Etapa 1</p><small>requisitos · fundamentação · planejamento</small></div><svg><use href="#i-check"></use></svg></div>
+              <div class="ms-item done"><span class="ms-dot"></span><div><b>20/11</b><p>Checkpoint + crise</p><small>riscos revisados · corte de 20%</small></div><svg><use href="#i-check"></use></svg></div>
+              <div class="ms-item done"><span class="ms-dot"></span><div><b>25/11</b><p>Validação</p><small>3/4 → ajuste → 4/4</small></div><svg><use href="#i-check"></use></svg></div>
+              <div class="ms-item done"><span class="ms-dot"></span><div><b>27/11</b><p>Entrega final</p><small>relatório · slides · demonstração</small></div><svg><use href="#i-check"></use></svg></div>
+              <p class="ms-note">Board atualizado ao longo dos ciclos · riscos revisados em 20/11 e 27/11.</p>
+            </div>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 05 · RISCOS E RACI -->
+        <section class="slide risk-slide" data-title="Riscos e RACI" data-presenter="Henrique" data-role="checklist e repasse" data-time="1:00" data-tag="Riscos e governança" data-notes="Os riscos não ficaram só na matriz inicial. Todos têm estado final e data de revisão: três controlados, um reclassificado e um novo risco monitorado, a definição da ferramenta. O RACI mostra o gargalo previsto: Raphael concentrava execução em validação e relatório; depois da crise, a revisão do checklist foi redistribuída para Henrique." data-optional="true" data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Riscos e governança</p>
+              <h2 class="title">Risco monitorado<br><em>não vira surpresa.</em></h2>
+            </div>
+            <span class="pill green head-pill"><svg class="pill-ico"><use href="#i-shield"></use></svg> revisão em 20/11 e 27/11</span>
+          </div>
+
+          <div class="risk-layout">
+            <div class="risk-register">
+              <div class="rr-head"><span>Risco</span><span>Estado final</span><span>Dono</span></div>
+              <div class="rr-row"><span><b>R-01</b> Registros incompletos</span><span class="pill green">controlado</span><span class="owner">HC</span></div>
+              <div class="rr-row"><span><b>R-02</b> Alerta sem responsável</span><span class="pill green">controlado</span><span class="owner">EP</span></div>
+              <div class="rr-row"><span><b>R-03</b> Suspeito × confirmado</span><span class="pill green">mitigado</span><span class="owner">EM</span></div>
+              <div class="rr-row"><span><b>R-04</b> Atraso na validação</span><span class="pill blue">reclassificado</span><span class="owner">RS</span></div>
+              <div class="rr-row new"><span><b>N-01</b> Ferramenta de prototipação</span><span class="pill amber">monitorado</span><span class="owner">EM</span></div>
+              <p class="rr-note">Nenhum risco virou crise não tratada. O novo risco foi absorvido e registrado no board.</p>
+            </div>
+
+            <div class="raci-box">
+              <div class="panel-head"><b>RACI</b><span>5 atividades × 5 integrantes</span></div>
+              <table class="raci">
+                <thead><tr><th>Atividade</th><th>Edu</th><th>Eli</th><th>Hen</th><th>Rap</th><th>Bru</th></tr></thead>
+                <tbody>
+                  <tr><td>Planejamento e quadro</td><td class="ra">R/A</td><td>C</td><td>I</td><td>I</td><td>C</td></tr>
+                  <tr><td>Protótipo do painel</td><td>I</td><td class="ra">R/A</td><td>C</td><td>I</td><td>I</td></tr>
+                  <tr><td>Checklist de repasse</td><td>I</td><td>I</td><td class="ra">R/A</td><td>C</td><td class="r">R</td></tr>
+                  <tr><td>Validação dos artefatos</td><td>A</td><td>C</td><td>C</td><td class="ra">R</td><td>C</td></tr>
+                  <tr><td>Relatório e apresentação</td><td>A</td><td class="r">R</td><td class="r">R</td><td class="r">R</td><td class="r">R</td></tr>
+                </tbody>
+              </table>
+              <div class="raci-summary">
+                <div><b>Riscos residuais</b><span class="pill green">baixos</span></div>
+                <div><b>Revisões</b><span>20/11 · 27/11</span></div>
+              </div>
+              <p class="raci-note"><b>Gargalo previsto:</b> Raphael concentrava R em validação e relatório. A revisão do checklist foi redistribuída para Henrique.</p>
+              <div class="raci-rules">
+                <span>Regras de governança</span>
+                <p><i>1</i> Todo cartão tem responsável, prazo e status.</p>
+                <p><i>2</i> Decisão relevante cita o artigo que a sustenta.</p>
+                <p><i>3</i> Risco é revisado a cada checkpoint, mesmo sem mudança.</p>
+              </div>
+            </div>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 06 · PLANEJADO × REALIZADO -->
+        <section class="slide realized-slide" data-title="Planejado × realizado" data-presenter="Eduardo" data-role="planejamento e crise" data-time="1:40" data-tag="Execução" data-notes="Este é o centro da apresentação. O planejado foi executado, com um desvio registrado. A Etapa 1 foi entregue; a primeira versão saiu no prazo; o checkpoint de 20/11 coincidiu com a crise e foi respondido; a validação começou em 21/11, deu 3/4, gerou o ajuste M1 em 23/11 e fechou 4/4; a entrega final saiu em 27/11. Nenhum marco atrasou. O único desvio de escopo foi o campo próxima ação, que passou de livre para uma ação por alerta." data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Execução · 13/11 → 27/11</p>
+              <h2 class="title">O plano mudou<br><em>onde precisava.</em></h2>
+            </div>
+            <div class="kpi-inline"><div><b>4/4</b><span>marcos</span></div><div><b>0</b><span>atrasos</span></div><div><b>100%</b><span>cartões rastreáveis</span></div></div>
+          </div>
+
+          <div class="timeline">
+            <div class="tl-line"></div>
+            <article class="phase done">
+              <span class="phase-date">13/11</span>
+              <div class="phase-card"><span class="phase-label">Etapa 1</span><b>Planejado</b><p>Requisitos, fundamentação e planejamento.</p><b>Ocorreu</b><p>Entrega completa no Classroom.</p><span class="phase-evidence"><em>Evidência</em> PDF no Classroom</span><span class="phase-status"><svg><use href="#i-check"></use></svg> concluído</span></div>
+            </article>
+            <article class="phase done">
+              <span class="phase-date">14–19/11</span>
+              <div class="phase-card"><span class="phase-label">1ª versão</span><b>Planejado</b><p>Painel e checklist iniciais.</p><b>Ocorreu</b><p>Campos especificados e telas criadas.</p><span class="phase-evidence"><em>Evidência</em> cartões no board</span><span class="phase-status"><svg><use href="#i-check"></use></svg> concluído</span></div>
+            </article>
+            <article class="phase crisis">
+              <span class="phase-date">20/11</span>
+              <div class="phase-card"><span class="phase-label">Checkpoint</span><b>Planejado</b><p>Revisão de riscos.</p><b>Ocorreu</b><p>Crise: corte de 20% respondido.</p><span class="phase-evidence"><em>Evidência</em> cartão Crise</span><span class="phase-status"><svg><use href="#i-check"></use></svg> concluído</span></div>
+            </article>
+            <article class="phase focus">
+              <span class="phase-date">21–25/11</span>
+              <div class="phase-card"><span class="phase-label">Validação</span><b>Planejado</b><p>Avaliar o repasse A→B.</p><b>Ocorreu</b><p>3/4 → ajuste M1 → 4/4.</p><span class="phase-evidence"><em>Evidência</em> registro 3/4→4/4</span><span class="phase-status"><svg><use href="#i-check"></use></svg> concluído</span></div>
+            </article>
+            <article class="phase done">
+              <span class="phase-date">26–27/11</span>
+              <div class="phase-card"><span class="phase-label">Entrega</span><b>Planejado</b><p>Relatório e demonstração.</p><b>Ocorreu</b><p>Consolidação final.</p><span class="phase-evidence"><em>Evidência</em> relatório final</span><span class="phase-status"><svg><use href="#i-check"></use></svg> concluído</span></div>
+            </article>
+          </div>
+
+          <div class="execution-read">
+            <span class="pill green"><svg class="pill-ico"><use href="#i-check"></use></svg> 4/4 marcos</span>
+            <p><b>Leitura:</b> o desvio foi de escopo, não de prazo. O ajuste M1 melhorou o repasse.</p>
+            <span class="read-note">0 atrasos</span>
+          </div>
+
+          <div class="deviation-band">
+            <span class="pill red">M1 · 23/11</span>
+            <p><b>Desvio registrado:</b> “próxima ação” livre → <b>uma ação por alerta</b>. Causa: ambiguidade na 1ª rodada (3/4). Impacto: checklist e telas revisados, sem atraso.</p>
+            <span class="deviation-tag">ajuste de escopo</span>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 07 · PAINEL -->
+        <section class="slide panel-slide" data-title="Painel de alertas" data-presenter="Eliezir" data-role="protótipo do painel" data-time="1:50" data-tag="Produto · painel" data-notes="No painel, o operador vê num relance o que é suspeito e o que está validado. O AL-014 mostra 237,6 volts observados e nada confirmado. O número 2 mostra o bloqueio: sem responsável e sem próxima ação, o repasse não acontece. O número 3 mostra o histórico: três verificações registradas, com quem, quando e o que foi checado. Não é um alerta solto; é um caso com trilha." data-source="Protótipo Palato Energy">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Produto · painel de alertas</p>
+              <h2 class="title">O painel separa o que se viu<br><em>do que se confirmou.</em></h2>
+            </div>
+            <div class="head-stack"><span class="demo-chip"><span></span> protótipo navegável</span><span class="key-tag"><b>237,6 V</b> observados · nada confirmado</span></div>
+          </div>
+
+          <div class="panel-layout">
+            <div class="panel-info">
+              <div class="feature"><span>1</span><div><b>Dado observado (suspeito)</b><p>237,6 V no PMU-03. Ainda não é dado validado.</p></div></div>
+              <div class="feature"><span>2</span><div><b>Responsável e próxima ação</b><p>Sem os dois, o repasse do alerta fica bloqueado.</p></div></div>
+              <div class="feature"><span>3</span><div><b>Histórico de verificações</b><p>3 registros: o que foi checado, por quem e quando.</p></div></div>
+              <div class="state-legend">
+                <span class="pill gray"><i class="st-dot"></i>Pendente</span>
+                <span class="pill blue"><i class="st-dot"></i>Em verificação</span>
+                <span class="pill amber"><i class="st-dot"></i>Suspeito</span>
+                <span class="pill green"><i class="st-dot"></i>Validado</span>
+              </div>
+            </div>
+            <figure class="shot panel-shot">
+              <img src="assets/callouts/painel-alerta.png" alt="Detalhe do alerta AL-014 com dado observado suspeito, dado confirmado ausente, responsável em aberto e histórico de verificações.">
+              <span class="pin" style="left:5%;top:32%">1</span>
+              <span class="pin" style="left:5%;top:49%">2</span>
+              <span class="pin" style="left:5%;top:65%">3</span>
+              <figcaption>AL-014 · PMU-03 · leitura observada de 237,6 V</figcaption>
+            </figure>
+          </div>
+          <p class="source">protótipo Palato Energy; classificação baseada em Caleb, Shao &amp; Kaabouch (2026).</p>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 08 · CHECKLIST -->
+        <section class="slide checklist-slide" data-title="Passagem de turno" data-presenter="Henrique &amp; Bruno" data-role="checklist e repasse" data-time="1:20" data-tag="Produto · repasse" data-notes="O checklist fecha o repasse. São cinco campos, e os campos 4 e 5 são obrigatórios. No AL-014, faltam próxima ação e responsável: o sistema mostra 3/5 e bloqueia o envio. O AL-015 também está bloqueado. O turno B só encerra quando confirma o recebimento e declara, por escrito, a próxima ação que entendeu." data-source="Protótipo Palato Energy; Plocher et al. (2011)">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Produto · passagem de turno</p>
+              <h2 class="title">Sem os 5 campos,<br><em>o repasse não sai.</em></h2>
+            </div>
+            <span class="pill red head-pill"><svg class="pill-ico"><use href="#i-alert"></use></svg> bloqueio lógico ativo</span>
+          </div>
+
+          <div class="checklist-layout">
+            <div class="checklist-rules">
+              <div class="blocked-count"><b>3/5</b><span>preenchidos no AL-014</span></div>
+              <p class="analogy">Como um carrinho conferido antes do caixa.</p>
+              <ol class="five-list">
+                <li><span>1</span><b>Observação</b></li>
+                <li><span>2</span><b>Estado da verificação</b></li>
+                <li><span>3</span><b>Verificações realizadas</b></li>
+                <li class="req"><span>4</span><b>Próxima ação</b><em>obrigatório</em></li>
+                <li class="req"><span>5</span><b>Responsável</b><em>obrigatório</em></li>
+              </ol>
+              <p class="receipt"><b>Recebimento:</b> o turno B confirma e declara a próxima ação entendida.</p>
+            </div>
+            <figure class="shot checklist-shot">
+              <img src="assets/callouts/checklist-form.png" alt="Formulário de passagem de turno com cinco campos; AL-014 está 3/5 e o envio está bloqueado.">
+              <span class="pin" style="left:36%;top:12%">1</span>
+              <span class="pin" style="left:68%;top:12%">2</span>
+              <span class="pin" style="left:36%;top:26%">3</span>
+              <span class="pin" style="left:36%;top:42%">4</span>
+              <span class="pin" style="left:68%;top:42%">5</span>
+              <div class="blocked-callout"><svg><use href="#i-alert"></use></svg> Bloqueado: AL-014 e AL-015</div>
+              <figcaption>Turno A → Turno B · checklist de 5 campos</figcaption>
+            </figure>
+          </div>
+          <p class="source">protótipo Palato Energy; checklist baseado em Plocher et al. (2011).</p>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 09 · VALIDAÇÃO -->
+        <section class="slide validation-slide" data-title="Validação" data-presenter="Raphael" data-role="validação dos artefatos" data-time="1:20" data-tag="Validação" data-notes="A validação foi feita em ambiente simulado, com o cenário AL-001, medidor ME-014. O turno A registrou e preencheu. O turno B respondeu quatro perguntas usando apenas painel e checklist. Na primeira rodada, os cinco campos estavam completos, mas a continuidade ficou 3/4: com duas verificações pendentes, o campo próxima ação admitia duas respostas. O ajuste foi uma ação por alerta. Na segunda rodada, 4/4. O erro virou evidência de melhoria." data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Validação · ambiente simulado</p>
+              <h2 class="title">3/4 → ajuste → <em>4/4.</em></h2>
+            </div>
+            <div class="scenario-chip"><span>Cenário</span><b>AL-001</b><small>ME-014 · Setor 3</small></div>
+          </div>
+
+          <div class="validation-layout">
+            <div class="chart-card">
+              <div class="chart-row">
+                <div class="chart-label"><b>Continuidade</b><span>informações recuperadas</span></div>
+                <div class="chart-bars">
+                  <div class="bar-row"><span>1ª rodada</span><div class="bar-track"><i class="bar amber" style="width:75%">3/4</i></div></div>
+                  <div class="bar-row"><span>2ª rodada</span><div class="bar-track"><i class="bar green" style="width:100%">4/4</i></div></div>
+                </div>
+              </div>
+              <div class="chart-row compact">
+                <div class="chart-label"><b>Completude</b><span>5 campos essenciais</span></div>
+                <div class="chart-bars"><div class="bar-row"><span>cenário</span><div class="bar-track"><i class="bar green" style="width:100%">5/5</i></div></div></div>
+              </div>
+              <p class="chart-note">A 1ª rodada não falhou: revelou um campo ambíguo.</p>
+            </div>
+
+            <div class="validation-side">
+              <div class="cause-card">
+                <span class="card-label">Causa → ajuste</span>
+                <p><b>Causa:</b> “próxima ação” admitia duas respostas com duas verificações pendentes.</p>
+                <p><b>Ajuste:</b> uma próxima ação por alerta, em 23/11, sem impacto no prazo.</p>
+              </div>
+              <div class="questions-card">
+                <span class="card-label">O turno B recuperou</span>
+                <div class="q-row"><span>1</span>Status do alerta<i>✓</i></div>
+                <div class="q-row"><span>2</span>Verificações realizadas<i>✓</i></div>
+                <div class="q-row"><span>3</span>Próxima ação<i>✓</i></div>
+                <div class="q-row"><span>4</span>Responsável<i>✓</i></div>
+              </div>
+              <p class="qualifier"><svg><use href="#i-shield"></use></svg> Resultado válido <b>em ambiente simulado</b>.</p>
+            </div>
+          </div>
+
+          <div class="validation-method">
+            <span class="card-label">Método</span>
+            <p>AL-001 · turno A registra · turno B responde <b>apenas com painel + checklist</b>.</p>
+            <span class="pill gray">2 rodadas</span>
+          </div>
+
+          <div class="validation-lesson">
+            <b>O erro virou decisão de produto.</b>
+            <span>A 1ª rodada 3/4 está registrada no relatório com causa e correção.</span>
+          </div>
+
+          <div class="validation-summary">
+            <span class="pill green"><svg class="pill-ico"><use href="#i-check"></use></svg> meta atingida</span>
+            <p><b>5/5</b> completude e <b>4/4</b> continuidade após o ajuste.</p>
+            <span>A 1ª rodada 3/4 está registrada como aprendizado.</span>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 10 · CRISE -->
+        <section class="slide crisis-slide" data-title="Missão 4 · crise" data-presenter="Eduardo" data-role="planejamento e crise" data-time="1:30" data-tag="Gestão de crise" data-notes="Em 20 de novembro, corte de 20% do orçamento. Impacto: prototipação e validação, com risco para os indicadores 1 e 2. Comparamos três alternativas: ferramenta paga, ferramenta gratuita ou reduzir a validação. A tabela mostra prós e contras. Escolhemos B: custo zero, acesso do professor sem login e continuidade preservada. O cronograma foi mantido; o risco de atraso foi reclassificado. Resposta fundamentada e viável: Selo Gestão de Crises." data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Missão 4 · a crise inesperada</p>
+              <h2 class="title">20% menos orçamento.<br><em>A mesma prioridade.</em></h2>
+            </div>
+            <span class="pill green head-pill"><svg class="pill-ico"><use href="#i-shield"></use></svg> Selo Gestão de Crises</span>
+          </div>
+
+          <div class="crisis-impact">
+            <div><span>Impacto</span><b>Corte de 20%</b><p>Recursos de prototipação e validação.</p></div>
+            <div><span>Risco</span><b>Indicadores 1 e 2</b><p>Completude e continuidade.</p></div>
+            <div><span>Janela</span><b>20/11 → 27/11</b><p>Sem folga no cronograma.</p></div>
+          </div>
+
+          <div class="alternatives">
+            <div class="alt-head"><span>Alternativa</span><span>Prós</span><span>Contras</span><span>Decisão</span></div>
+            <div class="alt-row"><span><b>A</b> Ferramenta paga</span><span>recursos prontos · edição rápida</span><span>custo incompatível com o corte</span><span>—</span></div>
+            <div class="alt-row chosen"><span><b>B</b> Ferramenta gratuita</span><span>custo zero · acesso sem login</span><span>exige revisão do escopo visual</span><span class="pill green">escolhida</span></div>
+            <div class="alt-row"><span><b>C</b> Reduzir validação</span><span>economiza tempo</span><span>sacrifica o objetivo central</span><span>—</span></div>
+          </div>
+
+          <div class="crisis-bottom">
+            <div class="decision-card">
+              <span class="card-label">Decisão B · critério</span>
+              <p><b>Preservar a continuidade e o acesso do professor</b> sem custo adicional.</p>
+              <ul class="decision-reasons"><li><i>✓</i> custo zero para o projeto</li><li><i>✓</i> acesso sem login</li><li><i>✓</i> indicadores 1 e 2 preservados</li></ul>
+              <div class="decision-tags"><span class="pill green">objetivo central</span><span class="pill blue">A1 preservado</span><span class="pill gray">custo zero</span></div>
+            </div>
+            <div class="replan-card">
+              <span class="card-label">Replanejamento</span>
+              <ul><li>Cronograma mantido.</li><li>Risco de atraso reclassificado.</li><li>Decisão registrada no board em 20/11.</li><li>Nenhum marco alterado.</li></ul>
+            </div>
+          </div>
+
+          <div class="crisis-lesson">
+            <div><span>Preservado</span><p>objetivo central · cronograma · indicadores 1 e 2</p></div>
+            <div><span>Mudou</span><p>ferramenta de prototipação · risco reclassificado</p></div>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 11 · RESULTADOS -->
+        <section class="slide results-slide" data-title="Resultados e limites" data-presenter="Raphael" data-role="validação dos artefatos" data-time="1:10" data-tag="Resultados" data-notes="Os indicadores foram atingidos em ambiente simulado: 5/5 campos, 4/4 informações após o ajuste, 100% dos cartões rastreáveis e pelo menos uma contribuição por integrante por ciclo. Nenhuma meta ficou sem registro. As limitações são curtas e explícitas: cenário único, operadores simulados pela equipe, viés de familiaridade e ausência de integração real. As recomendações atacam esses limites." data-source="Relatório de execução · GP 26.2">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Resultados, limites e próximos passos</p>
+              <h2 class="title">Resultado com limite,<br><em>não com atalho.</em></h2>
+            </div>
+            <span class="pill green head-pill"><svg class="pill-ico"><use href="#i-check"></use></svg> metas atingidas em ambiente simulado</span>
+          </div>
+
+          <div class="results-metrics">
+            <div><b>5/5</b><span>completude do repasse</span></div>
+            <div><b>4/4</b><span>continuidade após ajuste</span></div>
+            <div><b>100%</b><span>cartões rastreáveis</span></div>
+            <div><b>≥1</b><span>contribuição por integrante/ciclo</span></div>
+          </div>
+
+          <div class="results-bottom">
+            <div class="limits-box">
+              <span class="card-label">Limitações explícitas</span>
+              <ul>
+                <li>Cenário único: generalização limitada.</li>
+                <li>Operadores simulados pela própria equipe.</li>
+                <li>Viés de familiaridade com o desenho do painel.</li>
+                <li>Sem integração real ou confirmação técnica da causa.</li>
+              </ul>
+            </div>
+            <div class="recs-box">
+              <span class="card-label">Recomendações</span>
+              <ol>
+                <li>Testar mais cenários: dois alertas simultâneos e verificação em curso.</li>
+                <li>Incluir a supervisão operacional como destinatária do encaminhamento.</li>
+                <li>Aplicar a convenção visual dos estados também ao checklist.</li>
+              </ol>
+            </div>
+          </div>
+          <div class="results-foot">
+            <span class="pill green"><svg class="pill-ico"><use href="#i-check"></use></svg> 3/4 → ajuste → 4/4</span>
+            <p><b>Leitura:</b> a falha da 1ª rodada virou ajuste documentado; nenhuma meta ficou sem registro.</p>
+            <span class="results-qualifier">em ambiente simulado</span>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+        <section class="slide refs-slide" data-title="Referências" data-presenter="Equipe" data-role="todos os integrantes" data-time="0:20" data-tag="Referências" data-notes="As três referências que sustentam decisões do projeto, no padrão ABNT. O relatório de execução é a fonte dos números apresentados." data-optional="true" data-source="ABNT · relatório final">
+          <div class="slide-head">
+            <div>
+              <p class="eyebrow"><span class="eb-dot"></span> Referências</p>
+              <h2 class="title">Base científica.</h2>
+            </div>
+            <p class="head-note">ABNT · mesmas referências do relatório final.</p>
+          </div>
+
+          <ol class="ref-list">
+            <li>
+              <span class="ref-num">01</span>
+              <p>CALEB; SHAO; KAABOUCH. <b>False Data Injection Attacks on Smart Grids: Attack Models, Challenges and Future Directions.</b> Springer, 2026. Disponível em: <span class="ref-url">link.springer.com/article/10.1007/s10207-026-01262-w</span>. Acesso em: 10 nov. 2026.</p>
+            </li>
+            <li>
+              <span class="ref-num">02</span>
+              <p>DE BAKKER, K.; BOONSTRA, A.; WORTMANN, H. <b>Risk Management Affecting IS/IT Project Success through Communicative Action.</b> Project Management Journal, [S. l.], 2011.</p>
+            </li>
+            <li>
+              <span class="ref-num">03</span>
+              <p>PLOCHER, T. et al. <b>Effective Shift Handover.</b> 2011.</p>
+            </li>
+            <li class="internal">
+              <span class="ref-num">04</span>
+              <p>PALATO ENERGY. <b>Relatório de execução — GP 26.2.</b> Maceió: IFAL, 2026. Documento interno.</p>
+            </li>
+          </ol>
+          <p class="refs-note">Os três primeiros artigos sustentam decisões do produto; o quarto documenta os números da execução.</p>
+          <span class="corner-num"></span>
+        </section>
+
+        <!-- 13 · ENCERRAMENTO -->
+        <section class="slide closing-slide" data-title="Encerramento" data-presenter="Eduardo" data-role="planejamento e crise" data-time="0:40" data-tag="Perguntas" data-notes="Fechamos com a frase que resume o projeto. Um repasse completo não é burocracia; é continuidade operacional. Cada integrante tem uma entrega concreta e pode responder sobre qualquer parte. Obrigado. Estamos abertos às perguntas." data-source="Projeto Palato Energy · GP 26.2">
+          <div class="closing-grid">
+            <div class="closing-main">
+              <p class="eyebrow"><span class="eb-dot"></span> Encerramento</p>
+              <h2 class="closing-quote">Um repasse completo<br>não é burocracia.<br><em>É continuidade operacional.</em></h2>
+              <p class="closing-sub">O alerta passa de turno. O contexto precisa passar junto.</p>
+              <div class="contrib-row">
+                <div><b>Eduardo</b><span>planejamento · crise</span></div>
+                <div><b>Eliezir</b><span>protótipo · especificação</span></div>
+                <div><b>Henrique</b><span>checklist · repasse</span></div>
+                <div><b>Raphael</b><span>validação · exercício A→B</span></div>
+                <div><b>Bruno</b><span>checklist · revisão</span></div>
+              </div>
+            </div>
+            <div class="closing-side">
+              <div class="thanks-card">
+                <div class="brand-lockup closing-lockup"><img class="brand-logo lg" src="assets/logo-mark.png" alt=""><span class="wordmark"><b>PALATO</b><em>ENERGY</em></span></div>
+                <h3>Obrigado.</h3>
+                <p>Perguntas e arguição</p>
+                <div class="thanks-foot">GP 26.2 · IFAL · 2026</div>
+              </div>
+            </div>
+          </div>
+          <span class="corner-num"></span>
+        </section>
+
+      </main>
+
+      <footer class="footbar">
+        <div class="foot-left">
+          <span class="foot-brand">Palato Energy</span>
+          <span class="foot-sep"></span>
+          <span class="foot-desc">Repasse completo, todos os turnos.</span>
+        </div>
+        <div class="foot-center">
+          <div class="progress" role="progressbar" aria-label="Progresso da apresentação"><span id="progress-fill"></span></div>
+          <span class="foot-count" id="counter">01 / 13</span>
+        </div>
+        <div class="foot-right">
+          <span class="timer" id="timer">00:00 <em>/ 00:20</em></span>
+          <button class="foot-btn" id="pause-btn" type="button" title="Pausar cronômetro (P)" aria-label="Pausar cronômetro"><svg><use href="#i-pause"></use></svg></button>
+          <button class="foot-btn" id="presenter-btn" type="button" title="Abrir visão do apresentador (V)" aria-label="Abrir visão do apresentador"><svg><use href="#i-screen"></use></svg></button>
+        </div>
+      </footer>
+
+    </div>
+  </div>
+</div>
+
+<!-- Sumário -->
+<div class="overlay" id="toc" aria-hidden="true">
+  <div class="overlay-panel toc-panel">
+    <div class="overlay-head">
+      <div><span class="eyebrow"><span class="eb-dot"></span> Sumário</span><h3>Execução, evolução e crise</h3></div>
+      <button class="icon-btn" data-close aria-label="Fechar sumário"><svg><use href="#i-x"></use></svg></button>
+    </div>
+    <div class="toc-meta"><span>13 slides</span><span>15:00</span><span>5 apresentadores</span><span>GP 26.2</span></div>
+    <ol class="toc-list" id="toc-list"></ol>
+    <div class="overlay-foot"><span><kbd>T</kbd> fecha o sumário</span><span><kbd>N</kbd> notas</span><span><kbd>V</kbd> visão do apresentador</span></div>
+  </div>
+</div>
+
+<!-- Notas -->
+<div class="notes-bar" id="notes" aria-hidden="true">
+  <div class="notes-inner">
+    <div class="notes-head">
+      <div><span class="eyebrow"><span class="eb-dot"></span> Notas do apresentador</span><b id="notes-title">Capa</b><span class="notes-presenter" id="notes-presenter">Eduardo</span></div>
+      <div class="notes-meta"><span id="notes-time">0:20</span><span id="notes-elapsed">00:00 / 00:20</span><button class="icon-btn sm" data-close-notes aria-label="Fechar notas"><svg><use href="#i-x"></use></svg></button></div>
+    </div>
+    <p id="notes-text"></p>
+    <div class="notes-hint"><kbd>N</kbd> fechar · <kbd>P</kbd> pausar · <kbd>V</kbd> segunda tela · <kbd>F</kbd> tela cheia</div>
+  </div>
+</div>
+
+<script src="js/deck.js"></script>
+</body>
+</html>
