@@ -452,10 +452,16 @@ svg { display: block; }
 
 /* Capa: troca do vermelho pelo preto e do preto pelo vermelho */
 .slide.cover .home-hero {
+  background: #1b1714;
+}
+.hero-photo {
+  position: absolute; top: 0; right: 0; bottom: 0; width: 44%;
   background:
-    linear-gradient(90deg, rgba(17, 15, 13, .97) 0%, rgba(17, 15, 13, .93) 36%, rgba(17, 15, 13, .64) 66%, rgba(17, 15, 13, .28) 100%),
-    url("../assets/wine-hero.jpg") center 42% / cover no-repeat,
-    #1b1714;
+    linear-gradient(90deg, #1b1714 0%, rgba(27, 23, 20, .84) 8%, rgba(27, 23, 20, .28) 27%, rgba(27, 23, 20, .03) 58%, rgba(27, 23, 20, .12) 100%),
+    url("../assets/control-room-hero.jpg") center center / cover no-repeat;
+  filter: saturate(.68) contrast(1.04) brightness(.96);
+  opacity: .98;
+  pointer-events: none;
 }
 .slide.cover .home-footer {
   background: var(--brand);

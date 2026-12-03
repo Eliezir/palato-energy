@@ -102,7 +102,7 @@ assets/screens/             # recortes-fonte do painel e do checklist
 assets/logo-mark.png        # ícone quadrado (16–32 px), transparente
 assets/logo-palato-energy.png  # arquivo original da marca
 assets/favicon.png          # favicon derivado do ícone
-assets/wine-hero.jpg        # fundo do hero: Amy Chen / Unsplash
+assets/control-room-hero.jpg  # painel do hero: Fernando Narvaez / Pexels
 assets/fonts/               # Instrument Sans local (sem CDN)
 palato-energy-apresentacao.pdf  # backup em PDF, 16:9
 ```
@@ -114,4 +114,4 @@ palato-energy-apresentacao.pdf  # backup em PDF, 16:9
 - O resultado é sempre qualificado como **“em ambiente simulado”**.
 - O PDF é gerado com `preferCSSPageSize` (960 × 540 pt), uma página por slide.
 - A capa recria a estrutura da home: menu em caixa alta, busca, hero, faixa "Bem-vindo", três cartões de seção e rodapé com equipe/lema.
-- Foto de fundo do hero: **Amy Chen / Unsplash**, licença Unsplash, salva localmente em `assets/wine-hero.jpg`.
+- Foto do painel do hero: **Fernando Narvaez / Pexels**, licença Pexels, recortada para remover a marca da concessionária e salva em `assets/control-room-hero.jpg`.
