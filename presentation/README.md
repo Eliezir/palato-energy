@@ -102,7 +102,7 @@ assets/screens/             # recortes-fonte do painel e do checklist
 assets/logo-mark.png        # ícone quadrado (16–32 px), transparente
 assets/logo-palato-energy.png  # arquivo original da marca
 assets/favicon.png          # favicon derivado do ícone
-assets/control-room-hero.jpg  # painel do hero: Fernando Narvaez / Pexels
+assets/logo-mark-hi.png     # logo em alta resolução usada no hero
 assets/fonts/               # Instrument Sans local (sem CDN)
 palato-energy-apresentacao.pdf  # backup em PDF, 16:9
 ```
@@ -114,4 +114,4 @@ palato-energy-apresentacao.pdf  # backup em PDF, 16:9
 - O resultado é sempre qualificado como **“em ambiente simulado”**.
 - O PDF é gerado com `preferCSSPageSize` (960 × 540 pt), uma página por slide.
 - A capa recria a estrutura da home: menu em caixa alta, busca, hero, faixa "Bem-vindo", três cartões de seção e rodapé com equipe/lema.
-- Foto do painel do hero: **Fernando Narvaez / Pexels**, licença Pexels, recortada para remover a marca da concessionária e salva em `assets/control-room-hero.jpg`.
+- O hero usa a logo original em alta resolução (`assets/logo-mark-hi.png`), sem filtros ou baixa opacidade.
