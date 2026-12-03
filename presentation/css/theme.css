@@ -454,15 +454,13 @@ svg { display: block; }
 .slide.cover .home-hero {
   background: #1b1714;
 }
-.hero-photo {
-  position: absolute; top: 0; right: 0; bottom: 0; width: 44%;
-  background:
-    linear-gradient(90deg, #1b1714 0%, rgba(27, 23, 20, .84) 8%, rgba(27, 23, 20, .28) 27%, rgba(27, 23, 20, .03) 58%, rgba(27, 23, 20, .12) 100%),
-    url("../assets/control-room-hero.jpg") center center / cover no-repeat;
-  filter: saturate(.68) contrast(1.04) brightness(.96);
-  opacity: .98;
+.hero-mark {
+  position: absolute; right: 54px; bottom: 22px;
+  width: 176px; height: 176px;
+  opacity: 1;
   pointer-events: none;
 }
+
 .slide.cover .home-footer {
   background: var(--brand);
   border-top: 3px solid var(--brand-yellow);
