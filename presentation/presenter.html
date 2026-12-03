@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Visão do apresentador · Palato Energy</title>
+<style>
+  :root {
+    --red: #e90202;
+    --green: #22a35a;
+    --amber: #e8a33d;
+    --ink: #f4f4f6;
+    --muted: #a3a3ad;
+    --line: #2a2a31;
+    --sans: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
+    --mono: "Cascadia Code", Consolas, monospace;
+  }
+  @font-face {
+    font-family: "Instrument Sans";
+    src: url("assets/fonts/instrument-sans-latin.woff2") format("woff2");
+    font-weight: 400 700;
+    font-display: swap;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh;
+    background: #0f0f12; color: var(--ink);
+    font-family: var(--sans);
+    display: flex; flex-direction: column;
+  }
+  header {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 16px 22px; border-bottom: 1px solid var(--line);
+    background: #151519;
+  }
+  .brand { display: flex; align-items: center; gap: 9px; font-size: 13px; font-weight: 700; }
+  .logo { width: 24px; height: 24px; border-radius: 6px; display: block; }
+  .meta { display: flex; align-items: center; gap: 14px; color: var(--muted); font: 11px/1 var(--mono); }
+  .meta b { color: var(--ink); }
+  main { flex: 1; display: grid; grid-template-columns: 1fr 280px; gap: 0; min-height: 0; }
+  .notes-col { padding: 24px 26px; display: flex; flex-direction: column; min-width: 0; }
+  .eyebrow { color: #77777f; font: 10px/1 var(--mono); text-transform: uppercase; letter-spacing: .1em; }
+  h1 { margin: 8px 0 4px; font-size: 26px; line-height: 1.1; letter-spacing: -.03em; }
+  .presenter { color: var(--muted); font-size: 12px; }
+  .notes { margin: 20px 0 0; color: #d7d7de; font-size: 19px; line-height: 1.6; max-width: 760px; }
+  .next { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); font-size: 12px; }
+  .next b { color: var(--ink); }
+  aside { border-left: 1px solid var(--line); padding: 24px 20px; display: flex; flex-direction: column; gap: 16px; }
+  .timer { font: 38px/1 var(--mono); letter-spacing: -.04em; }
+  .timer span { display: block; margin-top: 5px; color: var(--muted); font-size: 12px; }
+  .timer.warn { color: var(--amber); }
+  .timer.over { color: var(--red); }
+  .progress { height: 5px; border-radius: 5px; background: #26262d; overflow: hidden; }
+  .progress i { display: block; height: 100%; background: var(--red); border-radius: 5px; transition: width .3s; }
+  .controls { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  button {
+    height: 42px; border: 1px solid #33333c; border-radius: 7px;
+    background: #1b1b21; color: var(--ink); font: 12px/1 var(--sans);
+    cursor: pointer;
+  }
+  button:hover { background: #24242c; }
+  button.primary { background: var(--red); border-color: var(--red); }
+  button.primary:hover { background: #c90026; }
+  .hint { color: #6f6f79; font-size: 10px; line-height: 1.5; margin-top: auto; }
+  .offline { padding: 40px; color: var(--muted); font-size: 14px; line-height: 1.6; }
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><img class="logo" src="assets/logo-mark.png" alt=""> Palato Energy · visão do apresentador</div>
+  <div class="meta"><span id="counter">01 / 13</span><span id="clock">00:00 / 00:20</span></div>
+</header>
+<main>
+  <section class="notes-col">
+    <span class="eyebrow">Slide atual</span>
+    <h1 id="title">Aguardando a apresentação…</h1>
+    <div class="presenter" id="presenter">Abra esta janela pela apresentação principal (tecla V).</div>
+    <p class="notes" id="notes">As notas aparecem aqui quando a janela principal estiver conectada.</p>
+    <div class="next" id="next"></div>
+  </section>
+  <aside>
+    <div class="timer" id="timer">00:00<span>orçamento 00:20</span></div>
+    <div class="progress"><i id="progress"></i></div>
+    <div class="controls">
+      <button type="button" data-action="prev">← Anterior</button>
+      <button type="button" data-action="next" class="primary">Avançar →</button>
+      <button type="button" data-action="pause" id="pause">Pausar</button>
+      <button type="button" data-action="reset">Reiniciar</button>
+    </div>
+    <div class="hint">
+      Esta janela é a segunda tela. A plateia deve ver apenas o palco.<br><br>
+      <b>P</b> pausa · <b>R</b> reinicia · <b>N</b> notas no palco.
+    </div>
+  </aside>
+</main>
+
+<script>
+(function () {
+  "use strict";
+  var state = null;
+  var timerEl = document.getElementById("timer");
+  var progress = document.getElementById("progress");
+  var counter = document.getElementById("counter");
+  var clock = document.getElementById("clock");
+  var title = document.getElementById("title");
+  var presenter = document.getElementById("presenter");
+  var notes = document.getElementById("notes");
+  var next = document.getElementById("next");
+  var pause = document.getElementById("pause");
+
+  function fmt(seconds) {
+    var m = Math.floor(seconds / 60);
+    var s = Math.floor(seconds % 60);
+    return String(m).padStart(2, "0") + ":" + String(s).padStart(2, "0");
+  }
+  function paint() {
+    if (!state) return;
+    var ratio = state.planned ? state.elapsed / state.planned : 0;
+    timerEl.className = "timer" + (ratio > 1 ? " over" : ratio > .9 ? " warn" : "");
+    timerEl.innerHTML = fmt(state.elapsed) + "<span>orçamento " + fmt(state.planned) + "</span>";
+    progress.style.width = ((state.index + 1) / state.total * 100) + "%";
+    counter.textContent = String(state.index + 1).padStart(2, "0") + " / " + state.total;
+    clock.textContent = fmt(state.elapsed) + " / " + fmt(state.planned);
+    title.textContent = state.title;
+    presenter.textContent = state.presenter + (state.role ? " · " + state.role : "");
+    notes.textContent = state.notes;
+    next.innerHTML = state.next ? "<span>Próximo:</span> <b>" + state.next + "</b>" : "";
+    pause.textContent = state.paused ? "Retomar" : "Pausar";
+  }
+  function send(action) {
+    if (window.opener && !window.opener.closed) {
+      window.opener.postMessage({ type: "cmd", action: action }, "*");
+    }
+  }
+  window.addEventListener("message", function (event) {
+    var data = event.data || {};
+    if (data.type === "state") { state = data; paint(); }
+  });
+  document.addEventListener("keydown", function (event) {
+    if (event.ctrlKey || event.metaKey || event.altKey) return;
+    var k = event.key;
+    if (k === "ArrowRight" || k === " ") { event.preventDefault(); send("next"); }
+    else if (k === "ArrowLeft") { event.preventDefault(); send("prev"); }
+    else if (k === "p" || k === "P") { event.preventDefault(); send("pause"); }
+    else if (k === "r" || k === "R") { event.preventDefault(); send("reset"); }
+    else if (k === "n" || k === "N") { event.preventDefault(); send("open-notes"); }
+  });
+  document.querySelectorAll("[data-action]").forEach(function (button) {
+    button.addEventListener("click", function () { send(button.dataset.action); });
+  });
+  if (window.opener && !window.opener.closed) {
+    window.opener.postMessage({ type: "ready" }, "*");
+  } else {
+    document.getElementById("presenter").textContent = "Abra esta janela pela apresentação principal (tecla V) para conectar as notas e o cronômetro.";
+  }
+})();
+</script>
+</body>
+</html>

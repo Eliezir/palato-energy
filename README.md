@@ -16,6 +16,7 @@ Governança, comunicação e painel de alertas para mitigação de FDIA (*False 
 | `produto-gerencial.md` | Especificação do produto (painel, checklist, validação) |
 | `demonstracao-ferramenta.md` | Roteiro da demonstração do GitHub Projects |
 | `slides.md` | Estrutura da apresentação |
+| `presentation/` | Deck final em HTML (13 slides, 15 min) — abra `presentation/index.html` |
 
 ## Board
 
