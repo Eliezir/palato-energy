@@ -23,7 +23,7 @@ Deck de **13 slides** para a defesa da Etapa 2, centrado em **execução, evolu�
 | Validado | `#167A3D` | `#EEF9F1` |
 | Em verificação | `#1D5FBF` | `#EEF4FC` |
 
-**Tipografia:** Instrument Sans local, sem CDN. Títulos de seção e etiquetas em caixa alta; o corpo acadêmico permanece em caixa mista. **Logo:** ícone quadrado (`assets/logo-mark.png`, transparente), símbolo branco com raio amarelo no hero (`assets/logo-mark-light.png`) e lockup tipográfico na capa, topo e encerramento; `assets/favicon.png` como favicon.
+**Tipografia:** Instrument Sans local, sem CDN. Títulos de seção e etiquetas em caixa alta; o corpo acadêmico permanece em caixa mista. **Logo:** ícone quadrado (`assets/logo-mark.png`, transparente) e lockup tipográfico na capa, topo e encerramento; `assets/favicon.png` como favicon.
 
 ## Como abrir
 
@@ -100,7 +100,6 @@ js/deck.js                  # navegação, sumário, notas, cronômetro e segund
 assets/callouts/            # recortes de tela com pins 1–5
 assets/screens/             # recortes-fonte do painel e do checklist
 assets/logo-mark.png        # ícone quadrado (16–32 px), transparente
-assets/logo-mark-light.png  # símbolo branco com raio amarelo (hero da capa)
 assets/logo-palato-energy.png  # arquivo original da marca
 assets/favicon.png          # favicon derivado do ícone
 assets/fonts/               # Instrument Sans local (sem CDN)
