@@ -371,9 +371,9 @@ svg { display: block; }
 .btn-main svg { width: 14px; height: 14px; }
 .hero-meta { color: #fff; font: 9.5px/1 var(--mono); }
 .hero-mark {
-  position: absolute; right: 54px; bottom: 18px;
-  width: 196px; height: 196px;
-  opacity: .96;
+  position: absolute; right: 54px; bottom: 20px;
+  width: 180px; height: 180px;
+  opacity: 1;
   pointer-events: none;
 }
 
